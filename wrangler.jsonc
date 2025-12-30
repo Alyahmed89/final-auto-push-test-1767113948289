@@ -1,0 +1,10 @@
+
+{
+  "name": "final-github-auto-push-test",
+  "compatibility_date": "2024-01-01",
+  "main": "dist/worker.js",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS"
+  }
+}
